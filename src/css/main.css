@@ -1,1 +1,48 @@
-/* Your CSS here. */
+.profile-page{
+    min-height: 100vh; 
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#fff;
+}
+
+.card > * { margin: 0; }
+
+.card{
+    background:#d98b64;
+    color:#fff;
+    padding:25px;
+    display:flex;
+    flex-direction:column;
+    align-items:center; 
+    gap:10px;
+    margin: 100px;
+}
+  
+.photo{
+    width:150px;
+    height:150px;
+    object-fit:cover;
+}
+
+.email{
+    font-style: italic; 
+}
+
+.github{
+    color:#573f14;
+    font-weight:900;
+}
+
+.introduction-1{
+    margin:8px 0 0;
+    line-height:1.5;
+    text-align:left;
+    align-self: stretch;
+    font-size: 14px;
+}
+
+.introduction-2{
+    margin-top: 8px;
+}
+  
